@@ -1,31 +1,39 @@
 ﻿Organization,Model,MMLU Score,Release Date,Model Type
-TII,Falcon 18b,70.5,Sep-23,Open
-Cohore,Command R+,75.73,Apr-24,Open
-Qwen,Qwen1.5 72b,77.46,Nov-23,Open
+Alibaba,Tess-v2.5-Qwen2-72B,84.4,Jun-24,Open
 Anthropic,Opus 3,88.2,Mar-24,Closed
-OpenAI,GPT-4,86.4,Apr-23,Closed
-OpenAI,GPT-4o,88.7,May-24,Closed
-Google,Gemini Ultra,83.7,Dec-23,Closed
-Mistral,Large,81.2,Feb-24,Open
-Mistral,Large 2,84.0,Jul-24,Open
-Meta,llama3 70b,82,Apr-24,Open
-Meta,llama3.1 70b,86,Jul-24,Open
-Meta,llama3.1 405b,88.6,Jul-24,Open
 Anthropic,Opus 2,78.5,Nov-23,Closed
 Anthropic,Sonnet 3.5,88.3,Jun-24,Closed
+Anthropic,Opus 1,77,Mar-23,Closed
+Anthropic,Opus 4.6,91.1,Feb-26,Closed
+Cohore,Command R+,75.73,Apr-24,Open
+DeepSeek,DeepSeek-v2.5,80.4,Sep-24,Open
+Google,Gemini Ultra,83.7,Dec-23,Closed
 Google,PaLM 2,78.3,May-23,Closed
 Google,PaLM,75.2,Apr-22,Closed
 Google,Gemini Pro,71.8,Dec-23,Closed
-Mistral,8x7b,71.3,Dec-23,Open
-OpenAI,GPT-3.5,70,Nov-22,Closed
+Meta,llama3 70b,82,Apr-24,Open
+Meta,llama3.1 70b,86,Jul-24,Open
+Meta,llama3.1 405b,88.6,Jul-24,Open
 Meta,Llama 65b,63.4,Jul-22,Open
-Mistral,8x22b,78.3,Apr-24,Open
 Meta,Llama2 70b,69.7,Jul-23,Open
-Anthropic,Opus 1,77,Mar-23,Closed
+Meta,Llama 4 Maverick,85.5,Apr-25,Open
 Microsoft,Phi3 14b,78.0,May-24,Open
-Alibaba,Tess-v2.5-Qwen2-72B,84.4,Jun-24,Open
-Tencent,Hunyuan-Large,89.9,Nov-24,Open
-DeepSeek,DeepSeek-v2.5,80.4,Sep-24,Open
-Qwen,Qwen2.5-72B,86.8,Sep-24,Open
+Microsoft,Phi4 14b,84.8,Dec-24,Open
+Mistral,Large,81.2,Feb-24,Open
+Mistral,Large 2,84.0,Jul-24,Open
+Mistral,8x7b,71.3,Dec-23,Open
+Mistral,8x22b,78.3,Apr-24,Open
+OpenAI,GPT-4,86.4,Apr-23,Closed
+OpenAI,GPT-4o,88.7,May-24,Closed
+OpenAI,GPT-3.5,70,Nov-22,Closed
 OpenAI,o1,92.3,Dec-24,Closed
+OpenAI,GPT-OSS-120B,90,Aug-25,Open
+OpenAI,GPT-OSS-20B,85.3,Aug-25,Open
+OpenAI,GPT-5,92.5,Aug-25,Closed
+OpenAI,GPT-4.5,90.8,Feb-25,Closed
+Qwen,Qwen1.5 72b,77.46,Nov-23,Open
+Qwen,Qwen2.5-72B,86.8,Sep-24,Open
+Qwen,Qwen3 VL 30B A3B Thinking,87.6,Sep-25,Open
+Tencent,Hunyuan-Large,89.9,Nov-24,Open
+TII,Falcon 18b,70.5,Sep-23,Open
 x.ai,Grok-2 Mini,86.2,Aug-24,Closed
