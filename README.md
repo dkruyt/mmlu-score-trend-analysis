@@ -18,9 +18,9 @@ This project analyzes the trend of MMLU (Massive Multitask Language Understandin
    git clone https://github.com/dkruyt/mmlu-score-trend-analysis.git
    ```
 
-2. Install the required dependencies:
+2. (Optional) Create virtual env and install dependencies:
    ```
-   pip install pandas matplotlib scikit-learn
+   make install
    ```
 
 ## Usage
@@ -29,9 +29,9 @@ This project analyzes the trend of MMLU (Massive Multitask Language Understandin
    - Ensure that you have a CSV file named `llm-mmlu.csv` in the same directory as the script.
    - The CSV file should contain the following columns: 'Model', 'Organization', 'Release Date', 'MMLU Score', 'Model Type'.
 
-2. Run the script:
-   ```
-   python mmlu_score_trend_analysis.py
+2. Run the script. Command will create virtual env, install dependencies and run script:
+   ```bash
+   make run
    ```
 
 3. View the results:
